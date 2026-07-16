@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Starlight Restaurant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header id="home">
+  <nav class="navbar">
+    <h1 class="logo">Restaurant</h1>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#reservation">Reservation</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <h2>Where Flavor Meets Tradition</h2>
+    <a href="#reservation" class="btn">Book a Table</a>
+  </div>
+</header>
+
+<!-- ================= MENU ================= -->
+<section id="menu">
+  <h2 class="section-title">Our Menu</h2>
+
+  <div class="menu-container">
+
+    <!-- Starters -->
+    <div class="menu-category">
+      <h3>Starters</h3>
+      <div class="menu-item">
+        <img src="garlic_bread.jpeg" alt="">
+        <div>
+          <h4>Garlic Bread</h4>
+          <p>Toasted bread with garlic butter</p>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="soup.jpeg" alt="">
+        <div>
+          <h4>Soup of the Day</h4>
+          <p>Fresh seasonal soup</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Course -->
+    <div class="menu-category">
+      <h3>Main Course</h3>
+      <div class="menu-item">
+        <img src="grilled_streak.jpeg" alt="">
+        <div>
+          <h4>Grilled Steak</h4>
+          <p>Served with herb butter</p>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="roast.jpeg" alt="">
+        <div>
+          <h4>Roast Chicken</h4>
+          <p>With seasonal vegetables</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Desserts -->
+    <div class="menu-category">
+      <h3>Desserts</h3>
+      <div class="menu-item">
+        <img src="chocolate_cake.jpeg" alt="">
+        <div>
+          <h4>Chocolate Cake</h4>
+          <p>Rich & creamy</p>
+        </div>
+      </div>
+      <div class="menu-item">
+        <img src="venilla.jpeg" alt="">
+        <div>
+          <h4>Ice Cream</h4>
+          <p>Vanilla & chocolate</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================= RESERVATION ================= -->
+<section id="reservation">
+  <h2 class="section-title">Book a Table</h2>
+
+  <form id="reservationForm">
+    <input type="text" id="name" placeholder="Name">
+    <input type="date" id="date">
+    <input type="time" id="time">
+    <input type="number" id="people" placeholder="Number of People">
+    <button type="submit">Reserve Now</button>
+  </form>
+</section>
+
+<!-- ================= REVIEWS ================= -->
+<section id="reviews">
+  <h2 class="section-title">Customer Reviews</h2>
+
+  <div class="review-box">
+    <p id="review-text">"Amazing food and cozy atmosphere!"</p>
+    <h4 id="review-name">– Ayesha</h4>
+    <button onclick="nextReview()">Next</button>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer id="footer">
+  <p>© 2025 Starlight Restaurant | Contact: info@restaurant.com  03242422333234</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
